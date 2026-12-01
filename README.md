@@ -1,17 +1,22 @@
+The closing triple backticks (`````) were missing after the Mermaid diagram and the `Project Structure` code block when you pasted, causing GitHub to swallow the rest of the file into those code blocks.
+
+Replace your entire **`README.md`** with this clean, complete version—every code fence is properly closed:
+
+````markdown
 <div align="center">
   <h1>📡 AppRadar AI</h1>
   <h3>Multi-Agent Mobile Competitive Intelligence Engine</h3>
   <p>
-    <a href="https://python.org"><img src="https://img.shields.io/badge/Python-3.11+-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" /></a>
-    <a href="https://langchain.com"><img src="https://img.shields.io/badge/LangChain-Supervisor_Pattern-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" /></a>
-    <a href="https://ai.google.dev"><img src="https://img.shields.io/badge/Google_Gemini-3.5_Flash_Lite-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" /></a>
-    <a href="https://docs.pydantic.dev"><img src="https://img.shields.io/badge/Pydantic-V2_Structured_Outputs-E92063?style=for-the-badge&logo=pydantic&logoColor=white" alt="Pydantic" /></a>
-    <a href="https://streamlit.io"><img src="https://img.shields.io/badge/Streamlit-Deployed-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" /></a>
+    <a href="[https://python.org](https://python.org)"><img src="[https://img.shields.io/badge/Python-3.11+-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3.11+-3776AB?style=for-the-badge&logo=python&logoColor=white)" alt="Python" /></a>
+    <a href="[https://langchain.com](https://langchain.com)"><img src="[https://img.shields.io/badge/LangChain-Supervisor_Pattern-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white](https://img.shields.io/badge/LangChain-Supervisor_Pattern-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)" alt="LangChain" /></a>
+    <a href="[https://ai.google.dev](https://ai.google.dev)"><img src="[https://img.shields.io/badge/Google_Gemini-3.5_Flash_Lite-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white](https://img.shields.io/badge/Google_Gemini-3.5_Flash_Lite-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)" alt="Gemini" /></a>
+    <a href="[https://docs.pydantic.dev](https://docs.pydantic.dev)"><img src="[https://img.shields.io/badge/Pydantic-V2_Structured_Outputs-E92063?style=for-the-badge&logo=pydantic&logoColor=white](https://img.shields.io/badge/Pydantic-V2_Structured_Outputs-E92063?style=for-the-badge&logo=pydantic&logoColor=white)" alt="Pydantic" /></a>
+    <a href="[https://streamlit.io](https://streamlit.io)"><img src="[https://img.shields.io/badge/Streamlit-Deployed-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/Streamlit-Deployed-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)" alt="Streamlit" /></a>
   </p>
   <p><strong>Turn any app idea, niche, or competitor name into a founder-ready Competitive Intelligence Battlecard across Google Play, Apple App Store, and Reddit.</strong></p>
   <p>
-    <a href="https://ihsankhan.web.app">Portfolio</a> •
-    <a href="https://github.com/ihsankhan-752/App-Radar-AI/issues">Report Bug</a> •
+    <a href="[https://ihsankhan.web.app](https://ihsankhan.web.app)">Portfolio</a> •
+    <a href="[https://github.com/ihsankhan-752/App-Radar-AI/issues](https://github.com/ihsankhan-752/App-Radar-AI/issues)">Report Bug</a> •
     <a href="mailto:ihsankhan886644@gmail.com">Contact</a>
   </p>
 </div>
@@ -28,7 +33,7 @@ Launching a mobile app without cross-store visibility means missing dominant mon
 
 ## 🏗️ System Architecture
 
-````mermaid
+```mermaid
 flowchart TD
     User["Founder / Product Manager"] -->|App Idea or Niche| UI["Streamlit Glassmorphic UI"]
     UI --> Supervisor["Lead Product Strategist Supervisor"]
@@ -53,6 +58,8 @@ flowchart TD
     Schema1 --> Supervisor
     Schema2 --> Supervisor
     Supervisor -->|Executive Markdown Synthesis| Battlecard["Competitive Intelligence Battlecard"]
+```
+````
 
 ### Why Supervisor + Subagent-as-a-Tool?
 
@@ -93,7 +100,7 @@ App-Radar-AI/
         ├── sub_agents.py           # Play Store & App Store subagents + @tool JSON wrappers
         └── supervisor_agent.py     # Lead Strategist Supervisor orchestrating parallel research
 
-````
+```
 
 ---
 
@@ -102,7 +109,7 @@ App-Radar-AI/
 ### 1. Clone the Repository
 
 ```bash
-git clone [https://github.com/ihsankhan-752/App-Radar-AI.git](https://github.com/ihsankhan-752/App-Radar-AI.git)
+git clone https://github.com/ihsankhan-752/App-Radar-AI.git
 cd App-Radar-AI
 
 ```
@@ -155,6 +162,6 @@ python -m streamlit run app.py
 
 **Ihsan Ullah (Ihsan Khan)** — Full-Stack & Agentic AI Developer
 
-- 🌐 Portfolio: [ihsankhan.web.app](https://www.google.com/url?sa=E&source=gmail&q=https://ihsankhan.web.app)
+- 🌐 Portfolio: [ihsankhan.web.app](https://ihsankhan.web.app)
 - 🐙 GitHub: [@ihsankhan-752](https://github.com/ihsankhan-752)
 - 📧 Email: [ihsankhan886644@gmail.com](https://www.google.com/search?q=mailto%3Aihsankhan886644%40gmail.com)
