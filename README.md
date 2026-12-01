@@ -1,24 +1,19 @@
-Here is a polished, recruiter- and founder-ready **`README.md`** tailored specifically to your exact file layout (`src/schema/schemas.py`, `src/tools/tools.py`, `src/agents/sub_agents.py`, `src/agents/supervisor_agent.py`, `app.py`), GitHub repository (`ihsankhan-752/App-Radar-AI`), and contact links.
-
-### `README.md`
-
-````markdown
 <div align="center">
-
-# 📡 AppRadar AI
-
-### Multi-Agent Mobile Competitive Intelligence Engine
-
-[![Python](https://img.shields.io/badge/Python-3.11+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
-[![LangChain](https://img.shields.io/badge/LangChain-Supervisor_Pattern-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)](https://langchain.com)
-[![Gemini](https://img.shields.io/badge/Google_Gemini-3.5_Flash_Lite-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)](https://ai.google.dev)
-[![Pydantic](https://img.shields.io/badge/Pydantic-V2_Structured_Outputs-E92063?style=for-the-badge&logo=pydantic&logoColor=white)](https://docs.pydantic.dev)
-[![Streamlit](https://img.shields.io/badge/Streamlit-Deployed-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://streamlit.io)
-
-**Turn any app idea, niche, or competitor name into a founder-ready Competitive Intelligence Battlecard across Google Play, Apple App Store, and Reddit.**
-
-[Portfolio](https://ihsankhan.web.app) • [Report Bug](https://github.com/ihsankhan-752/App-Radar-AI/issues) • [Contact](mailto:ihsankhan886644@gmail.com)
-
+  <h1>📡 AppRadar AI</h1>
+  <h3>Multi-Agent Mobile Competitive Intelligence Engine</h3>
+  <p>
+    <a href="https://python.org"><img src="https://img.shields.io/badge/Python-3.11+-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" /></a>
+    <a href="https://langchain.com"><img src="https://img.shields.io/badge/LangChain-Supervisor_Pattern-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" /></a>
+    <a href="https://ai.google.dev"><img src="https://img.shields.io/badge/Google_Gemini-3.5_Flash_Lite-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" /></a>
+    <a href="https://docs.pydantic.dev"><img src="https://img.shields.io/badge/Pydantic-V2_Structured_Outputs-E92063?style=for-the-badge&logo=pydantic&logoColor=white" alt="Pydantic" /></a>
+    <a href="https://streamlit.io"><img src="https://img.shields.io/badge/Streamlit-Deployed-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" /></a>
+  </p>
+  <p><strong>Turn any app idea, niche, or competitor name into a founder-ready Competitive Intelligence Battlecard across Google Play, Apple App Store, and Reddit.</strong></p>
+  <p>
+    <a href="https://ihsankhan.web.app">Portfolio</a> •
+    <a href="https://github.com/ihsankhan-752/App-Radar-AI/issues">Report Bug</a> •
+    <a href="mailto:ihsankhan886644@gmail.com">Contact</a>
+  </p>
 </div>
 
 ---
@@ -33,33 +28,31 @@ Launching a mobile app without cross-store visibility means missing dominant mon
 
 ## 🏗️ System Architecture
 
-```mermaid
+````mermaid
 flowchart TD
-    User([Founder / Product Manager]) -->|App Idea or Niche| UI[Streamlit Glassmorphic UI]
-    UI --> Supervisor[Lead Product Strategist Supervisor]
+    User["Founder / Product Manager"] -->|App Idea or Niche| UI["Streamlit Glassmorphic UI"]
+    UI --> Supervisor["Lead Product Strategist Supervisor"]
 
-    Supervisor -->|Parallel Tool Dispatch| PlayTool[analyze_play_store_competitors]
-    Supervisor -->|Parallel Tool Dispatch| AppTool[analyze_appstore_competitors]
+    Supervisor -->|Parallel Tool Dispatch| PlayTool["analyze_play_store_competitors"]
+    Supervisor -->|Parallel Tool Dispatch| AppTool["analyze_appstore_competitors"]
 
-    subgraph Android_Pipeline [Google Play Specialist Subagent]
-        PlayTool --> PlayAgent[Play Store Subagent]
-        PlayAgent --> T1[search_play_store]
-        PlayAgent --> T2[search_reddit_reviews]
-        PlayAgent -->|Validated JSON| Schema1[(StoreIntelReport)]
+    subgraph Android_Pipeline["Google Play Specialist Subagent"]
+        PlayTool --> PlayAgent["Play Store Subagent"]
+        PlayAgent --> T1["search_play_store"]
+        PlayAgent --> T2["search_reddit_reviews"]
+        PlayAgent -->|Validated JSON| Schema1["StoreIntelReport"]
     end
 
-    subgraph iOS_Pipeline [Apple App Store Specialist Subagent]
-        AppTool --> AppAgent[App Store Subagent]
-        AppAgent --> T3[search_appstore]
+    subgraph iOS_Pipeline["Apple App Store Specialist Subagent"]
+        AppTool --> AppAgent["App Store Subagent"]
+        AppAgent --> T3["search_appstore"]
         AppAgent --> T2
-        AppAgent -->|Validated JSON| Schema2[(StoreIntelReport)]
+        AppAgent -->|Validated JSON| Schema2["StoreIntelReport"]
     end
 
     Schema1 --> Supervisor
     Schema2 --> Supervisor
-    Supervisor -->|Executive Markdown Synthesis| Battlecard[Competitive Intelligence Battlecard]
-```
-````
+    Supervisor -->|Executive Markdown Synthesis| Battlecard["Competitive Intelligence Battlecard"]
 
 ### Why Supervisor + Subagent-as-a-Tool?
 
@@ -100,7 +93,7 @@ App-Radar-AI/
         ├── sub_agents.py           # Play Store & App Store subagents + @tool JSON wrappers
         └── supervisor_agent.py     # Lead Strategist Supervisor orchestrating parallel research
 
-```
+````
 
 ---
 
