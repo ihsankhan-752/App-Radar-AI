@@ -1,7 +1,3 @@
-The closing triple backticks (`````) were missing after the Mermaid diagram and the `Project Structure` code block when you pasted, causing GitHub to swallow the rest of the file into those code blocks.
-
-Replace your entire **`README.md`** with this clean, complete version—every code fence is properly closed:
-
 ````markdown
 <div align="center">
   <h1>📡 AppRadar AI</h1>
@@ -165,3 +161,7 @@ python -m streamlit run app.py
 - 🌐 Portfolio: [ihsankhan.web.app](https://ihsankhan.web.app)
 - 🐙 GitHub: [@ihsankhan-752](https://github.com/ihsankhan-752)
 - 📧 Email: [ihsankhan886644@gmail.com](https://www.google.com/search?q=mailto%3Aihsankhan886644%40gmail.com)
+
+```
+
+```
